@@ -1,0 +1,95 @@
+/* Basic styles for Winery Website */
+
+/* Sticky-footer layout */
+html, body { height: 100%; }
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fafafa;
+  color: #333;
+  display: flex;             /* header -> main -> footer */
+  flex-direction: column;
+}
+
+/* --- HEADER (brand left, nav right) --- */
+header {
+  background: #7a0b2e;
+  color: #fff;
+  padding: 12px 18px;
+  display: flex;                   /* left/right split */
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+header h1 { margin: 0; }
+.slogan { font-size: 12px; margin: 2px 0 0; color: #f0d9df; }
+
+/* --- NAV --- */
+nav { display: flex; gap: 12px; flex-wrap: wrap; }
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+nav a:hover { background: #a83750; }
+
+/* --- MAIN --- */
+main {
+  max-width: 900px;
+  width: 100%;
+  margin: 20px auto;
+  padding: 0 15px;
+  flex: 1;                           /* pushes footer to bottom */
+}
+
+/* --- FOOTER --- */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
+
+/* --- BUTTONS --- */
+button {
+  background: #7a0b2e;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover { background: #a83750; }
+
+/* --- Cards / forms (nice Login/Register) --- */
+.card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 18px;
+}
+.auth-card { max-width: 420px; margin: 24px auto; }
+
+.form-group { margin-bottom: 12px; }
+label { display: block; margin-bottom: 6px; font-weight: 600; }
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+input:focus { border-color: #7a0b2e; }
+
+/* --- Responsive --- */
+@media (max-width: 720px) {
+  header { flex-direction: column; text-align: center; }
+  nav { justify-content: center; }
+}
+
+
+
